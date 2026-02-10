@@ -1,0 +1,17 @@
+[
+  {
+    "file": "src/ascii_typer.c",
+    "arguments": [
+      "gcc",
+      "-fPIC",
+      "-I/usr/include/luajit-2.1",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "src/ascii_typer.c",
+      "-o",
+      "lua/ascii_typer/native.so"
+    ],
+    "directory": "/home/samisalami/.local/share/nvim/lazy/ascii-typer.nvim",
+    "output": "lua/ascii_typer/native.so"
+  }
+]
